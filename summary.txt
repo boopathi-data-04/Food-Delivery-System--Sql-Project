@@ -1,0 +1,14 @@
+FOOD DELIVERY SYSTEM - PROJECT SUMMARY
+Student Name: Boopathi P
+
+1. Stuck Orders Found: 2 orders 992 days-a "Preparing" stage la stuck irukku. Idha immediate ah deliver pannanum.
+
+2. Pending Payments: 8 payments inka Pending la irukku. Total amount Rs.120. Customer kitta collect pannanum.
+
+3. Top Customer: Arun Kumar than athigama order pannirukaru (10+ orders). Avarukku offer kudukkalam.
+
+4. Best Restaurant: SS Hyd Biryani than top - 5 star rating vaangiruku. Idha promotion pannalam.
+
+5. Dead Menu Items: 12 items ah yaarum order pannala. Adha menu la irunthu remove pannina nallathu.
+
+Conclusion: Database work aaguthu. Stuck orders and pending payments ah fix panna business improve aagum.
